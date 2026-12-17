@@ -10,7 +10,7 @@ const PRODUCTS = [
         oldPrice: 139990,
         tag: "ХИТ ПРОДАЖ",
         rating: "4.9",
-        image: "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-16-pro-blacktitanium-select?wid=1200&hei=1200&fmt=png-alpha",
+        image: "images/iphone-16-pro-blacktitanium-select.png",
         desc: "Мощный смартфон с профессиональной камерой, титановым корпусом и дисплеем Super Retina XDR.",
 
         colors: [
@@ -18,25 +18,25 @@ const PRODUCTS = [
                 id: "black",
                 name: "Чёрный титан",
                 hex: "#393A3D",
-                image: "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-16-pro-blacktitanium-select?wid=1200&hei=1200&fmt=png-alpha"
+                image: "images/iphone-16-pro-blacktitanium-select.png"
             },
             {
                 id: "white",
                 name: "Белый титан",
                 hex: "#D9D9D4",
-                image: "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-16-pro-whitetitanium-select?wid=1200&hei=1200&fmt=png-alpha"
+                image: "images/iphone-16-pro-whitetitanium-select.png"
             },
             {
                 id: "natural",
                 name: "Натуральный титан",
                 hex: "#B8B1A5",
-                image: "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-16-pro-naturaltitanium-select?wid=1200&hei=1200&fmt=png-alpha"
+                image: "images/iphone-16-pro-naturaltitanium-select.png"
             },
             {
                 id: "desert",
                 name: "Титан пустыни",
                 hex: "#BFA18C",
-                image: "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-16-pro-deserttitanium-select?wid=1200&hei=1200&fmt=png-alpha"
+                image: "images/iphone-16-pro-deserttitanium-select.png"
             }
         ],
 
@@ -79,7 +79,7 @@ const PRODUCTS = [
         oldPrice: 37990,
         tag: "ВЫБОР РЕДАКЦИИ",
         rating: "4.8",
-        image: "https://d1ncau8tqf99kp.cloudfront.net/converted/103364_original_local_1200x1050_v3_converted.webp",
+        image: "images/sonywh1000black.webp",
         desc: "Погрузитесь в музыку с адаптивным шумоподавлением и чистым детализированным звуком.",
 
         colors: [
@@ -87,25 +87,25 @@ const PRODUCTS = [
                 id: "black",
                 name: "Чёрный",
                 hex: "#242424",
-                image: "https://d1ncau8tqf99kp.cloudfront.net/converted/103364_original_local_1200x1050_v3_converted.webp"
+                image: "images/sonywh1000black.webp"
             },
             {
                 id: "silver",
                 name: "Серебристый",
                 hex: "#D5D3CD",
-                image: "https://d1ncau8tqf99kp.cloudfront.net/converted/103375_original_local_1200x1050_v3_converted.webp"
+                image: "images/sonywh1000silver.webp"
             },
             {
                 id: "blue",
                 name: "Полуночный синий",
                 hex: "#263B59",
-                image: "https://d1ncau8tqf99kp.cloudfront.net/converted/111295_original_local_1200x1050_v3_converted.webp"
+                image: "images/sonywh1000blue.webp"
             },
             {
                 id: "pink",
                 name: "Дымчато-розовый",
                 hex: "#C9B6B7",
-                image: "https://d1ncau8tqf99kp.cloudfront.net/converted/122345_original_local_1200x1050_v3_converted.webp"
+                image: "images/sonywh1000pink.webp"
             }
         ]
     },
@@ -118,7 +118,7 @@ const PRODUCTS = [
         oldPrice: 49990,
         tag: "НОВИНКА",
         rating: "4.9",
-        image: "https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/article/Apple-Watch-Series-10-lineup-240909_big.jpg.large.jpg",
+        image: "images/applewatch.jpg",
         desc: "Умные часы с большим OLED-дисплеем, мониторингом здоровья и расширенными спортивными функциями.",
 
         colors: [
@@ -126,37 +126,37 @@ const PRODUCTS = [
                 id: "jetblack",
                 name: "Чёрный алюминий",
                 hex: "#252525",
-                image: "https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/article/Apple-Watch-Series-10-lineup-240909_big.jpg.large.jpg"
+                image: "images/applewatch.jpg"
             },
             {
                 id: "rosegold",
                 name: "Розовое золото",
                 hex: "#D6B2A5",
-                image: "https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/article/Apple-Watch-Series-10-lineup-240909_big.jpg.large.jpg"
+                image: "images/applewatch.jpg"
             },
             {
                 id: "silver",
                 name: "Серебристый",
                 hex: "#C9CBCD",
-                image: "https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/article/Apple-Watch-Series-10-lineup-240909_big.jpg.large.jpg"
+                image: "images/applewatch.jpg"
             },
             {
                 id: "slate",
                 name: "Сланцевый титан",
                 hex: "#555B61",
-                image: "https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/article/Apple-Watch-Series-10-lineup-240909_big.jpg.large.jpg"
+                image: "images/applewatch.jpg"
             },
             {
                 id: "gold",
                 name: "Золотой титан",
                 hex: "#C9AD83",
-                image: "https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/article/Apple-Watch-Series-10-lineup-240909_big.jpg.large.jpg"
+                image: "images/applewatch.jpg"
             },
             {
                 id: "natural",
                 name: "Натуральный титан",
                 hex: "#B8B4AA",
-                image: "https://www.apple.com/newsroom/images/2024/09/introducing-apple-watch-series-10/article/Apple-Watch-Series-10-lineup-240909_big.jpg.large.jpg"
+                image: "images/applewatch.jpg"
             }
         ],
 
@@ -199,7 +199,7 @@ const PRODUCTS = [
         oldPrice: 27990,
         tag: "ПОПУЛЯРНОЕ",
         rating: "4.8",
-        image: "https://c.dns-shop.ru/thumb/st4/fit/wm/0/0/3908093ea7d4c4fbdcd0adcfd5769327/4b1c1955a2530fa2de2ad1f4faa496f553779822690c1505f5400e6c34a1dbe1.jpg.webp",
+        image: "images/airpods.webp",
         desc: "Компактные беспроводные наушники с активным шумоподавлением, адаптивным звуком и пространственным аудио.",
 
         colors: [
@@ -207,7 +207,7 @@ const PRODUCTS = [
                 id: "white",
                 name: "Белый",
                 hex: "#F1F1ED",
-                image: "https://c.dns-shop.ru/thumb/st4/fit/wm/0/0/3908093ea7d4c4fbdcd0adcfd5769327/4b1c1955a2530fa2de2ad1f4faa496f553779822690c1505f5400e6c34a1dbe1.jpg.webp"
+                image: "images/airpods.webp"
             }
         ],
 
@@ -248,7 +248,7 @@ const PRODUCTS = [
         oldPrice: 99990,
         tag: "СКОРО ХИТ",
         rating: "4.7",
-        image: "https://images.samsung.com/is/image/samsung/assets/ie/2501/specs/p1_163x346_Icyblue.jpg",
+        image: "images/s25silver.webp",
         desc: "Компактный флагманский смартфон Samsung с процессором Snapdragon 8 Elite for Galaxy, дисплеем Dynamic AMOLED 2X и интеллектуальными функциями Galaxy AI.",
 
         colors: [
@@ -256,25 +256,25 @@ const PRODUCTS = [
                 id: "icyblue",
                 name: "Голубой Icyblue",
                 hex: "#A9C9DF",
-                image: "https://images.samsung.com/is/image/samsung/assets/ie/2501/specs/p1_163x346_Icyblue.jpg"
+                image: "images/s25blue.webp"
             },
             {
                 id: "navy",
                 name: "Тёмно-синий Navy",
                 hex: "#344D70",
-                image: "https://images.samsung.com/is/image/samsung/assets/ie/2501/specs/p1_163x346_Navy.jpg"
+                image: "images/s25navy.webp"
             },
             {
                 id: "silver",
                 name: "Серебристый Silver Shadow",
                 hex: "#92979A",
-                image: "https://images.samsung.com/is/image/samsung/assets/ie/2501/specs/p1_163x346_Silver_Shadow.jpg"
+                image: "images/s25silver.webp"
             },
             {
                 id: "mint",
                 name: "Мятный Mint",
                 hex: "#A8C9B6",
-                image: "https://images.samsung.com/is/image/samsung/assets/ie/2501/specs/p1_163x346_Mint.jpg"
+                image: "images/s25mint.webp"
             }
         ],
 
@@ -322,7 +322,7 @@ const PRODUCTS = [
         oldPrice: 10990,
         tag: "ВЫГОДНО",
         rating: "4.6",
-        image: "https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw9e823dce/1_JBL_FLIP6_HERO_BLACK_29391_x2.png?sh=535&sw=535",
+        image: "images/jblflip1.avif",
         desc: "Портативная Bluetooth-колонка с мощным звуком, защитой IP67 и автономностью до 12 часов.",
 
         colors: [
@@ -330,49 +330,49 @@ const PRODUCTS = [
                 id: "black",
                 name: "Чёрный",
                 hex: "#252525",
-                image: "https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw9e823dce/1_JBL_FLIP6_HERO_BLACK_29391_x2.png?sh=535&sw=535"
+                image: "images/jblflip1.avif"
             },
             {
                 id: "teal",
                 name: "Бирюзовый",
                 hex: "#238E91",
-                image: "https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw282fca2b/1_JBL_FLIP6_HERO_TEAL_29399_x1.png?sh=535&sw=535"
+                image: "images/jblflip6.avif"
             },
             {
                 id: "grey",
                 name: "Серый",
                 hex: "#858585",
-                image: "https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw8c89af46/1_JBL_FLIP6_HERO_GREY_29399_x1.png?sh=535&sw=535"
+                image: "images/jblflip3.avif"
             },
             {
                 id: "pink",
                 name: "Розовый",
                 hex: "#D69BAA",
-                image: "https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw3e8e2165/1_JBL_FLIP6_HERO_PINK_29399_x1.png?sh=535&sw=535"
+                image: "images/jblflip4.avif"
             },
             {
                 id: "red",
                 name: "Красный",
                 hex: "#C73535",
-                image: "https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw639255de/1_JBL_FLIP6_HERO_RED_29399_x1.png?sh=535&sw=535"
+                image: "images/jblflip5.avif"
             },
             {
                 id: "blue",
                 name: "Синий",
                 hex: "#285B9B",
-                image: "https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dwf3a971a9/1_JBL_FLIP6_HERO_BLUE_29399_x1.png?sh=535&sw=535"
+                image: "images/jblflip2.avif"
             },
             {
                 id: "white",
                 name: "Белый",
                 hex: "#E9E9E5",
-                image: "https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw7bea456b/1_JBL_FLIP6_HERO_WHITE_29399_x1.png?sh=535&sw=535"
+                image: "images/jblflip7.avif"
             },
             {
                 id: "squad",
                 name: "Squad",
                 hex: "#686D55",
-                image: "https://www.jbl.com/dw/image/v2/BFND_PRD/on/demandware.static/-/Sites-masterCatalog_Harman/default/dw23d197c1/JBL_FLIP6_SQUAD_HERO_31828_x1.png?sh=535&sw=535"
+                image: "images/jblflip8.avif"
             }
         ],
 
@@ -415,7 +415,7 @@ const PRODUCTS = [
         oldPrice: 7990,
         tag: "ЛЁГКИЙ СТАРТ",
         rating: "4.5",
-        image: "https://www.mobilemaya.com/public/media/xiaomi-smart-band-9-midnight-black-official.webp",
+        image: "images/xiaomi-smart-band-9-mystic-rose-official.webp",
         desc: "Фитнес-браслет с AMOLED-дисплеем, мониторингом активности и автономностью до 21 дня.",
 
         colors: [
@@ -423,31 +423,31 @@ const PRODUCTS = [
                 id: "black",
                 name: "Полночный чёрный",
                 hex: "#292929",
-                image: "https://www.mobilemaya.com/public/media/xiaomi-smart-band-9-midnight-black-official.webp"
+                image: "images/xiaomi-smart-band-9-midnight-black-official.webp"
             },
             {
                 id: "silver",
                 name: "Ледниковый серебристый",
                 hex: "#C8C9C7",
-                image: "https://www.mobilemaya.com/public/media/xiaomi-smart-band-9-silver-official.webp"
+                image: "images/xiaomi-smart-band-9-silver-official.webp"
             },
             {
                 id: "rose",
                 name: "Мистическая роза",
                 hex: "#D8A5AA",
-                image: "https://www.mobilemaya.com/public/media/xiaomi-smart-band-9-mystic-rose-official.webp"
+                image: "images/xiaomi-smart-band-9-mystic-rose-official.webp"
             },
             {
                 id: "blue",
                 name: "Арктический синий",
                 hex: "#719BB9",
-                image: "https://www.mobilemaya.com/public/media/xiaomi-smart-band-9-blue-official.webp"
+                image: "images/xiaomi-smart-band-9-blue-official.webp"
             },
             {
                 id: "titan",
                 name: "Титановый серый",
                 hex: "#777B7D",
-                image: "https://www.mobilemaya.com/public/media/xiaomi-smart-band-9-titan-gray-official.webp"
+                image: "images/xiaomi-smart-band-9-titan-gray-official.webp"
             }
         ],
 
@@ -490,7 +490,7 @@ const PRODUCTS = [
         oldPrice: 4490,
         tag: "АКСЕССУАР",
         rating: "4.6",
-        image: "https://www.ankerjapan.com/cdn/shop/files/A25M7001.jpg?crop=center&height=900&v=1725950013&width=900&utm_source=chatgpt.com",
+        image: "images/wireless.avif",
         desc: "Компактная магнитная беспроводная зарядная станция для одновременной зарядки смартфона и наушников.",
 
         colors: [
@@ -498,7 +498,7 @@ const PRODUCTS = [
                 id: "white",
                 name: "Белый",
                 hex: "#E9E8E3",
-                image: "https://www.ankerjapan.com/cdn/shop/files/A25M7001.jpg?crop=center&height=900&v=1725950013&width=900&utm_source=chatgpt.com"
+                image: "images/anker-wireless-charger-white.avif"
             }
         ],
 
@@ -1589,7 +1589,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
         bootstrap.Modal.getOrCreateInstance(modalElement).show();
     });
-    
+
     // Таймер акции
 
     const countdownEnd =
