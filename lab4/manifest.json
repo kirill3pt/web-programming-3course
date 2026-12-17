@@ -1,0 +1,26 @@
+{
+    "name": "NEXUS — магазин гаджетов",
+    "short_name": "NEXUS",
+    "description": "Магазин современной электроники и гаджетов",
+    "start_url": "index.html",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#F5F3EE",
+    "theme_color": "#829B87",
+    "lang": "ru",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "assets/icon-192.svg",
+            "sizes": "192x192",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        },
+        {
+            "src": "assets/icon-512.svg",
+            "sizes": "512x512",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover">
+
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="theme-color" content="#829B87">
+
+    <meta name="description" content="NEXUS — магазин современной электроники и гаджетов.">
+
+    <title>Каталог — NEXUS</title>
+
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+    <!-- Стили -->
+    <link rel="stylesheet" href="mobilekit-assets/css/style.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/mobilekit-nexus.css">
+</head>
+
+<body>
+
+    <!-- Загрузчик -->
+    <div id="loader">
+        <div class="spinner-border text-primary" role="status"></div>
+    </div>
+
+    <!-- Шапка -->
+    <div id="header"></div>
+
+    <!-- Основное содержимое -->
+    <div id="appCapsule">
+
+        <main class="nexus-page nexus-catalog-page">
+
+            <div class="container catalog-container">
+
+                <!-- Заголовок -->
+                <div class="catalog-heading">
+                    <h1 class="title">Каталог</h1>
+                    <p class="subtitle">Технологии для вашего ритма</p>
+                </div>
+
+                <!-- Сортировка и количество товаров -->
+                <div class="catalog-toolbar">
+
+                    <span class="text-muted" id="catalogCount">
+                        8 товаров
+                    </span>
+
+                    <select class="form-control custom-select nexus-sort" id="sortSelect">
+                        <option value="popular">Сначала популярные</option>
+                        <option value="cheap">Сначала дешевле</option>
+                        <option value="expensive">Сначала дороже</option>
+                    </select>
+
+                </div>
+
+                <!-- Фильтры категорий -->
+                <div class="filter-pills" id="categoryFilters">
+
+                    <button class="filter-pill active" data-category="Все">
+                        Все
+                    </button>
+
+                    <button class="filter-pill" data-category="Смартфоны">
+                        Смартфоны
+                    </button>
+
+                    <button class="filter-pill" data-category="Аудио">
+                        Аудио
+                    </button>
+
+                    <button class="filter-pill" data-category="Часы">
+                        Часы
+                    </button>
+
+                    <button class="filter-pill" data-category="Аксессуары">
+                        Аксессуары
+                    </button>
+
+                </div>
+
+                <!-- Карточки товаров -->
+                <div class="row g-3 catalog-grid" id="catalogProducts"></div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <!-- Подвал -->
+    <div id="footer"></div>
+
+    <!-- Скрипты -->
+    <script src="mobilekit-assets/js/lib/bootstrap.min.js"></script>
+
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+    <script src="mobilekit-assets/js/plugins/splide/splide.min.js"></script>
+    <script src="mobilekit-assets/js/plugins/progressbar-js/progressbar.min.js"></script>
+
+    <script src="mobilekit-assets/js/base.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>

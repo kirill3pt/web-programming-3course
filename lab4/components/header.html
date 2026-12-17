@@ -1,0 +1,56 @@
+<!-- Мобильная шапка -->
+<div class="appHeader bg-light mobile-header">
+    <div class="left">
+        <a href="#sidebarPanel" class="headerButton" data-bs-toggle="offcanvas" aria-label="Открыть меню">
+            <ion-icon name="menu-outline"></ion-icon>
+        </a>
+    </div>
+
+    <div class="pageTitle nexus-logo">
+        <a href="index.html">NEXUS<span>.</span></a>
+    </div>
+
+    <div class="right">
+        <a href="catalog.html" class="headerButton" aria-label="Каталог">
+            <ion-icon name="search-outline"></ion-icon>
+        </a>
+
+        <a href="cart.html" class="headerButton cart-header-button" aria-label="Корзина">
+            <ion-icon name="bag-handle-outline"></ion-icon>
+            <span class="badge badge-primary" id="cartBadge">0</span>
+        </a>
+    </div>
+</div>
+
+<!-- Десктопная шапка -->
+<header class="desktop-header">
+    <div class="desktop-header-inner">
+
+        <a href="index.html" class="desktop-logo">
+            NEXUS<span>.</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Основная навигация">
+            <a href="index.html">Главная</a>
+            <a href="catalog.html">Каталог</a>
+            <a href="team.html">О нас</a>
+            <a href="contacts.html">Контакты</a>
+        </nav>
+
+        <div class="desktop-actions">
+
+            <a href="catalog.html" class="desktop-search">
+                <i class="bi bi-search"></i>
+                <span>Поиск товаров</span>
+            </a>
+
+            <a href="cart.html" class="desktop-cart">
+                <i class="bi bi-bag"></i>
+                <span>Корзина</span>
+                <span class="desktop-cart-badge" id="desktopCartBadge">0</span>
+            </a>
+
+        </div>
+
+    </div>
+</header>

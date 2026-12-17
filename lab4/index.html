@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#829B87">
+<meta name="description" content="NEXUS — магазин современной электроники и гаджетов.">
+<title>NEXUS — магазин гаджетов</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="mobilekit-assets/css/style.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/mobilekit-nexus.css">
+</head>
+<body>
+<div id="loader"><div class="spinner-border text-primary" role="status"></div></div>
+<div id="header"></div>
+<div id="appCapsule">
+<main class="nexus-home"><!-- Главный экран -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="row align-items-center g-5">
+
+                    <div class="col-lg-6">
+
+                        <span class="eyebrow">
+                            <i class="bi bi-stars"></i>
+                            ТЕХНОЛОГИИ БЛИЖЕ
+                        </span>
+
+                        <h1>
+                            Гаджеты, которые
+                            <br>
+                            <span class="gradient-text">меняют правила.</span>
+                        </h1>
+
+                        <p class="hero-copy">
+                            Открывайте новые возможности с тщательно подобранной
+                            электроникой. Только актуальные устройства, честные
+                            цены и быстрая доставка.
+                        </p>
+
+                        <div class="d-flex flex-wrap gap-3">
+
+                            <a href="catalog.html" class="btn btn-accent btn-lg">
+                                Выбрать гаджет
+                                <i class="bi bi-arrow-up-right"></i>
+                            </a>
+
+                            <a href="#categories" class="btn btn-outline-light btn-lg">
+                                Наш каталог
+                            </a>
+
+                        </div>
+
+                        <div class="hero-stats">
+
+                            <div>
+                                <strong>12K+</strong>
+                                <span>довольных клиентов</span>
+                            </div>
+
+                            <div>
+                                <strong>450+</strong>
+                                <span>моделей в каталоге</span>
+                            </div>
+
+                            <div>
+                                <strong>24/7</strong>
+                                <span>на связи</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="hero-art">
+
+                            <div class="hero-glow"></div>
+
+                            <div class="floating-chip chip-one">
+                                <i class="bi bi-lightning-charge-fill"></i>
+                                Новинки недели
+                            </div>
+
+                            <div class="device-card">
+                                <img src="https://d1ncau8tqf99kp.cloudfront.net/converted/103375_original_local_1200x1050_v3_converted.webp"
+                                    alt="Современный смартфон">
+                            </div>
+
+                            <div class="floating-chip chip-two">
+                                <span class="live-dot"></span>
+                                Подборка редакции
+                            </div>
+
+                            <div class="hero-orbit orbit-a"></div>
+                            <div class="hero-orbit orbit-b"></div>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Категории товаров -->
+        <section class="section-pad" id="categories">
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">ИССЛЕДУЙТЕ</span>
+
+                        <h2>
+                            Категории
+                            <span class="muted-heading">гаджетов</span>
+                        </h2>
+                    </div>
+
+                    <div class="slider-controls">
+
+                        <button class="icon-btn" id="catPrev" aria-label="Назад">
+                            <i class="bi bi-arrow-left"></i>
+                        </button>
+
+                        <button class="icon-btn" id="catNext" aria-label="Вперёд">
+                            <i class="bi bi-arrow-right"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="category-track" id="categoryTrack">
+
+                    <a class="category-card" href="catalog.html?category=Смартфоны">
+                        <img src="https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-16-pro-deserttitanium-select?wid=1200&hei=1200&fmt=png-alpha"
+                            onerror="this.src='https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-16-pro-deserttitanium-select?wid=1200&hei=1200&fmt=png-alpha'"
+                            alt="Смартфоны">
+
+                        <span>Смартфоны</span>
+                        <i class="bi bi-arrow-up-right"></i>
+                    </a>
+
+                    <a class="category-card" href="catalog.html?category=Аудио">
+                        <img src="https://www.sony.com/is/image/gwtprod/6145c1d32e6ac8e63a46c912dc33c5bb?fmt=png-alpha&hei=900&trf=trim&wid=900"
+                            alt="Аудио">
+
+                        <span>Аудио</span>
+                        <i class="bi bi-arrow-up-right"></i>
+                    </a>
+
+                    <a class="category-card" href="catalog.html?category=Часы">
+                        <img src="https://www.mobilemaya.com/public/media/xiaomi-smart-band-9-mystic-rose-official.webp"
+                            alt="Часы">
+
+                        <span>Умные часы</span>
+                        <i class="bi bi-arrow-up-right"></i>
+                    </a>
+
+                    <a class="category-card" href="catalog.html?category=Аксессуары">
+                        <img src="https://www.ankerjapan.com/cdn/shop/files/A25M7001.jpg?crop=center&height=900&v=1725950013&width=900"
+                            alt="Аксессуары">
+
+                        <span>Аксессуары</span>
+                        <i class="bi bi-arrow-up-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Популярные товары -->
+        <section class="section-pad section-dark">
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">ВЫБОР ПОКУПАТЕЛЕЙ</span>
+
+                        <h2>
+                            Популярное
+                            <span class="muted-heading">сейчас</span>
+                        </h2>
+                    </div>
+
+                    <a href="catalog.html" class="text-link">
+                        Весь каталог
+                        <i class="bi bi-arrow-up-right"></i>
+                    </a>
+
+                </div>
+
+                <div class="row g-4" id="featuredProducts"></div>
+
+            </div>
+        </section>
+
+        <!-- Специальное предложение -->
+        <section class="section-pad">
+            <div class="container">
+
+                <div class="promo-banner">
+
+                    <div>
+
+                        <span class="eyebrow">
+                            NEXUS WEEK / СПЕЦПРЕДЛОЖЕНИЕ
+                        </span>
+
+                        <h2>
+                            Время обновить
+                            <br>
+                            свои технологии.
+                        </h2>
+
+                        <p>
+                            Скидки до 25% на избранные устройства.
+                        </p>
+
+                        <div class="countdown" id="countdown">
+
+                            <div>
+                                <strong id="days">00</strong>
+                                <span>дней</span>
+                            </div>
+
+                            <b>:</b>
+
+                            <div>
+                                <strong id="hours">00</strong>
+                                <span>часов</span>
+                            </div>
+
+                            <b>:</b>
+
+                            <div>
+                                <strong id="minutes">00</strong>
+                                <span>минут</span>
+                            </div>
+
+                            <b>:</b>
+
+                            <div>
+                                <strong id="seconds">00</strong>
+                                <span>секунд</span>
+                            </div>
+
+                        </div>
+
+                        <a href="catalog.html" class="btn btn-accent mt-4">
+                            Успеть купить
+                            <i class="bi bi-arrow-up-right"></i>
+                        </a>
+
+                    </div>
+
+                    <div class="promo-visual">
+                        <img src="https://img.magnific.com/premium-photo/flat-lay-image-showcasing-various-charging-devices-stations-smartphones-laptops-other-gadgets-generative-ai_262708-29452.jpg?semt=ais_hybrid&w=740&q=80"
+                            alt="Гаджеты на столе">
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Истории покупателей -->
+        <section class="section-pad section-dark">
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="eyebrow">РЕАЛЬНЫЕ ВПЕЧАТЛЕНИЯ</span>
+
+                        <h2>
+                            Истории
+                            <span class="muted-heading">покупателей</span>
+                        </h2>
+                    </div>
+
+                    <span class="text-secondary small">
+                        Нажмите на историю, чтобы посмотреть отзыв
+                    </span>
+
+                </div>
+
+                <div class="stories-row">
+
+                    <button class="story" data-story="0">
+                        <span class="story-ring">
+                            <img src="https://static.wikia.nocookie.net/despicableme/images/9/92/Mel-DM3.png/revision/latest?cb=20231205124034&path-prefix=ru" alt="">
+                        </span>
+                        <span>Александр</span>
+                    </button>
+
+                    <button class="story" data-story="1">
+                        <span class="story-ring">
+                            <img src="https://static.wikia.nocookie.net/despicableme/images/9/92/Mel-DM3.png/revision/latest?cb=20231205124034&path-prefix=ru" alt="">
+                        </span>
+                        <span>Мария</span>
+                    </button>
+
+                    <button class="story" data-story="2">
+                        <span class="story-ring">
+                            <img src="https://static.wikia.nocookie.net/despicableme/images/9/92/Mel-DM3.png/revision/latest?cb=20231205124034&path-prefix=ru" alt="">
+                        </span>
+                        <span>Дмитрий</span>
+                    </button>
+
+                    <button class="story" data-story="3">
+                        <span class="story-ring">
+                            <img src="https://static.wikia.nocookie.net/despicableme/images/9/92/Mel-DM3.png/revision/latest?cb=20231205124034&path-prefix=ru" alt="">
+                        </span>
+                        <span>Екатерина</span>
+                    </button>
+
+                </div>
+
+            </div>
+            <!-- Модальное окно истории покупателя -->
+            <div class="modal fade" id="storyModal" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content">
+                        <div class="modal-header border-0">
+                            <h5 class="modal-title">История покупателя</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+                        </div>
+
+                        <div class="modal-body text-center pt-0">
+                            <div id="storyAvatar" class="mb-3"></div>
+                            <h5 id="storyName" class="mb-3"></h5>
+                            <p id="storyText" class="mb-0"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Обратная связь -->
+        <section class="section-pad">
+            <div class="container">
+
+                <div class="row g-5 align-items-center">
+
+                    <div class="col-lg-5">
+
+                        <span class="eyebrow">ОСТАЛИСЬ ВОПРОСЫ?</span>
+
+                        <h2>
+                            Давайте
+                            <span class="gradient-text">обсудим.</span>
+                        </h2>
+
+                        <p class="text-secondary">
+                            Поможем подобрать устройство, расскажем о доставке
+                            или просто ответим на ваш вопрос.
+                        </p>
+
+                        <div class="contact-detail">
+                            <i class="bi bi-chat-dots"></i>
+
+                            <div>
+                                <strong>Ответим в течение дня</strong>
+                                <span>В рабочие дни с 09:00 до 20:00</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="col-lg-7">
+
+                        <form class="contact-form" id="feedbackForm">
+                            <div class="row g-3">
+
+                                <div class="col-md-6">
+                                    <label class="form-label">Ваше имя</label>
+
+                                    <input class="form-control" name="name" required placeholder="Как к вам обращаться">
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label class="form-label">
+                                        Телефон или e-mail
+                                    </label>
+
+                                    <input class="form-control" name="contact" required placeholder="+7 900 000-00-00">
+                                </div>
+
+                                <div class="col-12">
+                                    <label class="form-label">Сообщение</label>
+
+                                    <textarea class="form-control" name="message" rows="4" required
+                                        placeholder="Напишите, чем мы можем помочь"></textarea>
+                                </div>
+
+                                <div class="col-12 d-flex align-items-center justify-content-between flex-wrap gap-3">
+
+                                    <small class="text-secondary">
+                                        Нажимая кнопку, вы соглашаетесь на
+                                        обработку данных.
+                                    </small>
+
+                                    <button class="btn btn-accent" type="submit">
+                                        Отправить
+                                        <i class="bi bi-arrow-right"></i>
+                                    </button>
+
+                                </div>
+
+                            </div>
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section></main>
+</div>
+<div id="footer"></div>
+<script src="mobilekit-assets/js/lib/bootstrap.min.js"></script>
+<script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+<script src="mobilekit-assets/js/plugins/splide/splide.min.js"></script>
+<script src="mobilekit-assets/js/plugins/progressbar-js/progressbar.min.js"></script>
+<script src="mobilekit-assets/js/base.js"></script>
+<script src="js/app.js"></script>
+</body></html>
