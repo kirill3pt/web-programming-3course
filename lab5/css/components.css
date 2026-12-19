@@ -1,0 +1,430 @@
+/* Общая структура страниц */
+
+.demo-container {
+    width: 90%;
+    max-width: 650px;
+    margin: 55px auto 70px;
+}
+
+.back-link {
+    display: inline-block;
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.demo-title {
+    font-size: 30px;
+    letter-spacing: -1px;
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 8px;
+}
+
+.demo-description {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+/* Блок компонента */
+
+.demo-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.demo-box h2 {
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.demo-box p {
+    color: var(--muted);
+}
+
+/* Кнопки */
+
+.demo-button {
+    display: inline-block;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 7px;
+    background: var(--accent);
+    color: #242323;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.demo-button:hover {
+    background: #E2B878;
+}
+
+.secondary-button {
+    background: var(--accent-light);
+    color: var(--text);
+}
+
+.secondary-button:hover {
+    background: #5A4A36;
+}
+
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Поля ввода */
+
+.demo-input,
+.demo-select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background: #28292D;
+    color: var(--text);
+    font-size: 14px;
+    outline: none;
+}
+
+.demo-input:focus,
+.demo-select:focus {
+    border-color: var(--accent);
+}
+
+.demo-input::placeholder {
+    color: #817D77;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+/* Сообщения формы */
+
+.form-message {
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+.success-message {
+    color: #91B99A;
+}
+
+.error-message {
+    color: var(--danger);
+}
+
+/* Проверка валидности */
+
+.demo-input:valid {
+    border-color: #91B99A;
+}
+
+.demo-input:focus:invalid,
+.demo-input:not(:placeholder-shown):invalid {
+    border-color: var(--danger);
+}
+
+.validation-hint {
+    display: none;
+    color: var(--danger);
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+.demo-input:not(:placeholder-shown):invalid+.validation-hint {
+    display: block;
+}
+
+/* Успешная проверка формы */
+
+.validation-success {
+    display: none;
+    color: #91B99A;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+#validationForm:has(#userName:valid):has(#userEmail:valid):has(#userPassword:valid) .validation-success {
+    display: block;
+}
+
+/* Счётчик */
+
+.counter-value {
+    font-size: 48px;
+    font-weight: 800;
+    color: var(--accent);
+    margin: 15px 0 25px;
+}
+
+/* Калькулятор */
+
+.calculator {
+    width: 100%;
+    max-width: 360px;
+    margin: 30px auto 0;
+    padding: 18px;
+    background: #292A2E;
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+.calculator-display {
+    min-height: 115px;
+    padding: 15px 10px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+.calculator-expression {
+    min-height: 25px;
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 8px;
+    word-break: break-all;
+}
+
+.calculator-current {
+    max-width: 100%;
+    color: var(--text);
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    overflow-wrap: anywhere;
+}
+
+.calculator-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.calc-button {
+    min-width: 0;
+    aspect-ratio: 1;
+    border: none;
+    border-radius: 15px;
+    background: #393A3F;
+    color: var(--text);
+    font-size: 21px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s, transform 0.15s;
+}
+
+.calc-button:hover {
+    background: #484950;
+}
+
+.calc-button:active {
+    transform: scale(0.94);
+}
+
+.calc-function {
+    background: #45423C;
+    color: #E4C18D;
+}
+
+.calc-operator {
+    background: var(--accent-light);
+    color: #E5B875;
+    font-size: 24px;
+}
+
+.calc-equals {
+    background: var(--accent);
+    color: #242323;
+    font-size: 25px;
+}
+
+.calc-equals:hover {
+    background: #E2B878;
+}
+
+@media (max-width: 400px) {
+    .calculator {
+        padding: 13px;
+        border-radius: 18px;
+    }
+
+    .calculator-buttons {
+        gap: 8px;
+    }
+
+    .calc-button {
+        border-radius: 12px;
+        font-size: 19px;
+    }
+
+    .calculator-current {
+        font-size: 36px;
+    }
+}
+
+/* Переключатель темы */
+
+.theme-preview {
+    background: #F2E6D0;
+    color: #303136;
+    border: 1px solid #D5C4A6;
+    border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 20px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.theme-preview.dark {
+    background: #303136;
+    color: #F2E6D0;
+    border-color: #514D46;
+}
+
+.theme-preview p {
+    color: inherit;
+    opacity: 0.8;
+    margin-top: 8px;
+}
+
+/* Модальное окно */
+
+.modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 100;
+    padding: 20px;
+}
+
+.modal-overlay.active {
+    display: block;
+}
+
+.modal-window {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 400px;
+    max-width: calc(100vw - 40px);
+    max-height: calc(100vh - 40px);
+    min-width: 260px;
+    min-height: 180px;
+
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--surface);
+    color: var(--text);
+    text-align: center;
+
+    resize: both;
+    overflow: auto;
+    box-sizing: border-box;
+}
+
+.modal-drag-handle {
+    margin-bottom: 12px;
+    cursor: grab;
+    user-select: none;
+    touch-action: none;
+}
+
+.modal-drag-handle:active {
+    cursor: grabbing;
+}
+
+.modal-window p {
+    color: var(--muted);
+    margin-bottom: 22px;
+}
+
+/* Прогресс-бар */
+
+.progress-track {
+    width: 100%;
+    height: 18px;
+    background: var(--accent-light);
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 20px 0;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: var(--accent);
+    border-radius: 20px;
+}
+
+.progress-value {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--accent);
+}
+
+.demo-range {
+    width: 100%;
+    accent-color: var(--accent);
+    margin: 15px 0;
+    cursor: pointer;
+}
+
+/* Показать / Скрыть пароль */
+
+.password-wrapper {
+    display: flex;
+    gap: 10px;
+}
+
+.password-wrapper .demo-input {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Адаптация */
+
+@media (max-width: 550px) {
+    .demo-container {
+        margin-top: 30px;
+    }
+
+    .demo-box {
+        padding: 20px;
+    }
+
+    .demo-title {
+        font-size: 25px;
+    }
+
+    .password-wrapper {
+        flex-direction: column;
+    }
+}

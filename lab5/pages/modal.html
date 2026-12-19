@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Модальное окно</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="demo-container">
+        <a href="../index.html" class="back-link">← На главную</a>
+
+        <h1 class="demo-title">Модальное окно. Усложненный вариант задания</h1>
+        <p class="demo-description">
+            Компонент открывает дополнительное окно поверх страницы.
+        </p>
+
+        <div class="demo-box">
+            <h2>Демонстрация</h2>
+            <p style="margin-bottom: 20px;">
+                Нажмите кнопку, чтобы открыть модальное окно.
+            </p>
+
+            <button class="demo-button" id="openModal">Открыть окно</button>
+        </div>
+    </main>
+
+    <div class="modal-overlay" id="modal">
+        <div class="modal-window">
+            <h2 class="modal-drag-handle">Модальное окно</h2>
+            <p>Это пример всплывающего окна, созданного с помощью HTML, CSS и JavaScript.</p>
+            <button class="demo-button" id="closeModal">Закрыть</button>
+        </div>
+    </div>
+
+</body>
+
+</html>

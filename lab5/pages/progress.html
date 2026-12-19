@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Прогресс-бар</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="demo-container">
+        <a href="../index.html" class="back-link">← На главную</a>
+
+        <h1 class="demo-title">Прогресс-бар</h1>
+        <p class="demo-description">
+            Компонент отображает процент выполнения задачи.
+        </p>
+
+        <div class="demo-box">
+            <h2>Уровень выполнения</h2>
+
+            <div class="progress-value" id="progressValue">0%</div>
+
+            <div class="progress-track">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+            <label for="progressSlider">Измените значение прогресса:</label>
+            <input type="range" class="demo-range" id="progressSlider" min="0" max="100" value="0">
+
+        </div>
+    </main>
+</body>
+
+</html>

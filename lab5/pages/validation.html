@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форма с валидацией</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="demo-container">
+        <a href="../index.html" class="back-link">← На главную</a>
+
+        <h1 class="demo-title">Форма с валидацией. Усложненный вариант задания</h1>
+        <p class="demo-description">
+            Проверка корректности данных средствами HTML и CSS без JavaScript.
+        </p>
+
+        <div class="demo-box">
+            <form id="validationForm" action="about:blank" method="get" target="validationFrame">
+
+                <div class="form-group">
+                    <label for="userName">Имя</label>
+                    <input type="text" class="demo-input" id="userName" placeholder="Введите имя" minlength="2"
+                        maxlength="40" required>
+                    <span class="validation-hint">
+                        Имя должно содержать от 2 до 40 символов.
+                    </span>
+                </div>
+
+                <div class="form-group">
+                    <label for="userEmail">Электронная почта</label>
+                    <input type="email" class="demo-input" id="userEmail" placeholder="example@mail.com" required>
+                    <span class="validation-hint">
+                        Введите корректный адрес электронной почты.
+                    </span>
+                </div>
+
+                <div class="form-group">
+                    <label for="userPassword">Пароль</label>
+                    <input type="password" class="demo-input" id="userPassword" placeholder="Минимум 6 символов"
+                        minlength="6" maxlength="30" required>
+                    <span class="validation-hint">
+                        Пароль должен содержать от 6 до 30 символов.
+                    </span>
+                </div>
+
+                <p class="validation-success">
+                    Всё хорошо! Данные заполнены корректно.
+                </p>
+            </form>
+        </div>
+        <iframe name="validationFrame" hidden></iframe>
+    </main>
+</body>
+
+</html>
